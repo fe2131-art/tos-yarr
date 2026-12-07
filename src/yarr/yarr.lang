@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Yarr TOS 7 Docker application.
+# File name MUST be: yarr.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr 是为 TerraMaster NAS 打造的极简开源网络订阅阅读器。添加 RSS 与 Atom 订阅，在简洁的三栏视图中阅读，收藏喜欢的文章，并能以 OPML 格式导入或导出订阅。基于官方 yarr Docker 镜像打包（MIT License）。默认无需账号和密码：能访问该应用的人都可以阅读和管理您的订阅，因此请仅在本地网络中使用。订阅与阅读状态保存在 TOS 数据文件夹中，重启后仍保留。网页界面为本地网络专用的纯 HTTP。"
+
+[zh-hk]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr 是為 TerraMaster NAS 打造的極簡開源網絡訂閱閱讀器。添加 RSS 與 Atom 訂閱，在簡潔的三欄視圖中閱讀，收藏喜歡的文章，並能以 OPML 格式匯入或匯出訂閱。基於官方 yarr Docker 映像打包（MIT License）。預設無需帳號和密碼：能存取該應用的人都可以閱讀和管理您的訂閱，因此請僅在本地網絡中使用。訂閱與閱讀狀態儲存在 TOS 資料資料夾中，重新啟動後仍保留。網頁介面為本地網絡專用的純 HTTP。"
+
+[en-us]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr is a minimalist, open-source web feed reader for your TerraMaster NAS. Add RSS and Atom feeds, read them in a clean three-pane view, star favourites, and import or export your subscriptions as OPML. Packaged from the official yarr Docker image (MIT License). No account or password is needed by default: anyone who can reach the app can read and manage your feeds, so keep it on your local network. Feeds and read state live in the TOS data folder and survive restarts. The web UI is plain HTTP for your local network only."
+
+[ko-kr]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr은 TerraMaster NAS를 위한 미니멀한 오픈소스 웹 피드 리더입니다. RSS와 Atom 피드를 추가하고 깔끔한 세 창 보기에서 읽으며, 마음에 드는 글을 즐겨찾기로 저장하고, 구독을 OPML 형식으로 가져오거나 내보낼 수 있습니다. 공식 yarr Docker 이미지(MIT License)를 기반으로 패키징되었습니다. 기본적으로 계정이나 비밀번호가 필요 없습니다. 앱에 접근할 수 있는 사람은 누구나 피드를 읽고 관리할 수 있으므로 로컬 네트워크에서만 사용하세요. 피드와 읽기 상태는 TOS 데이터 폴더에 저장되며 다시 시작해도 유지됩니다. 웹 UI는 로컬 네트워크 전용 일반 HTTP입니다."
+
+[ja-jp]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr は TerraMaster NAS 向けのミニマルなオープンソースの Web フィードリーダーです。RSS と Atom のフィードを追加し、すっきりした 3 ペイン表示で読み、お気に入りの記事にスターを付け、購読を OPML 形式でインポート／エクスポートできます。公式 yarr Docker イメージ（MIT License）を基にパッケージ化しました。既定ではアカウントもパスワードも不要です。アプリに到達できる人は誰でもフィードを読んで管理できるため、ローカルネットワーク内でのみ使ってください。フィードと既読状態は TOS データフォルダに保存され、再起動後も残ります。Web UI はローカルネットワーク専用の平文 HTTP です。"
+
+[de-de]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr ist ein minimalistischer Open-Source-Feedreader für Ihr TerraMaster NAS. Fügen Sie RSS- und Atom-Feeds hinzu, lesen Sie sie in einer übersichtlichen Drei-Spalten-Ansicht, markieren Sie Favoriten mit einem Stern und importieren oder exportieren Sie Ihre Abonnements als OPML. Paketiert aus dem offiziellen yarr-Docker-Image (MIT-Lizenz). Standardmäßig ist kein Konto und kein Passwort nötig: Wer die App erreichen kann, kann Ihre Feeds lesen und verwalten — nutzen Sie die App daher nur in Ihrem lokalen Netzwerk. Feeds und Lesestatus liegen im TOS-Datenordner und überleben Neustarts. Die Weboberfläche ist reines HTTP nur für Ihr lokales Netzwerk."
+
+[fr-fr]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr est un lecteur de flux web minimaliste et open source pour votre NAS TerraMaster. Ajoutez des flux RSS et Atom, lisez-les dans une vue claire à trois volets, marquez vos favoris d'une étoile et importez ou exportez vos abonnements au format OPML. Package créé à partir de l'image Docker officielle yarr (licence MIT). Aucun compte ni mot de passe n'est requis par défaut : toute personne pouvant atteindre l'application peut lire et gérer vos flux — gardez-la donc sur votre réseau local. Les flux et l'état de lecture sont conservés dans le dossier de données TOS et survivent aux redémarrages. L'interface web est en HTTP simple, réservée à votre réseau local."
+
+[it-it]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr è un lettore di feed web minimalista e open source per il tuo NAS TerraMaster. Aggiungi feed RSS e Atom, leggili in una chiara vista a tre riquadri, contrassegna i preferiti con una stella e importa o esporta le tue iscrizioni in formato OPML. Pacchetto basato sull'immagine Docker ufficiale di yarr (licenza MIT). Per impostazione predefinita non servono account né password: chiunque possa raggiungere l'app può leggere e gestire i tuoi feed — tienila quindi solo sulla tua rete locale. Feed e stato di lettura restano nella cartella dati TOS e sopravvivono ai riavvii. L'interfaccia web è in semplice HTTP, solo per la rete locale."
+
+[es-es]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr es un lector de feeds web minimalista y de código abierto para tu NAS TerraMaster. Añade feeds RSS y Atom, léelos en una vista clara de tres paneles, marca tus favoritos con una estrella e importa o exporta tus suscripciones en formato OPML. Empaquetado desde la imagen Docker oficial de yarr (licencia MIT). No se necesita cuenta ni contraseña por defecto: cualquiera que pueda llegar a la app puede leer y gestionar tus feeds, así que mantenla en tu red local. Los feeds y el estado de lectura viven en la carpeta de datos de TOS y sobreviven a los reinicios. La interfaz web es HTTP sin cifrar, solo para tu red local."
+
+[hu-hu]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "A Yarr minimalista, nyílt forráskódú webes feedolvasó a TerraMaster NAS-hoz. Adjon hozzá RSS- és Atom-hírcsatornákat, olvassa őket áttekinthető hárompanelos nézetben, csillagozza meg a kedvenceket, és importálja vagy exportálja feliratkozásait OPML formátumban. A hivatalos yarr Docker-kép (MIT licenc) alapján csomagolva. Alapértelmezés szerint nincs szükség fiókra vagy jelszóra: aki eléri az alkalmazást, olvashatja és kezelheti a hírcsatornáit — ezért csak a helyi hálózaton használja. A hírcsatornák és az olvasási állapot a TOS adatmappában élnek, és újraindítást is túlélnek. A webes felület sima HTTP, csak a helyi hálózatra."
+
+[pl-pl]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr to minimalistyczny, otwartoźródłowy czytnik kanałów internetowych dla Twojego NAS-a TerraMaster. Dodawaj kanały RSS i Atom, czytaj je w przejrzystym widoku trzypanelowym, oznaczaj ulubione gwiazdką oraz importuj i eksportuj subskrypcje w formacie OPML. Spakietowane z oficjalnego obrazu Docker yarr (licencja MIT). Domyślnie nie potrzeba konta ani hasła: każdy, kto może dotrzeć do aplikacji, może czytać Twoje kanały i nimi zarządzać — trzymaj ją więc tylko w sieci lokalnej. Kanały i stan przeczytania znajdują się w folderze danych TOS i przetrwają ponowne uruchomienia. Interfejs webowy to zwykłe HTTP, tylko dla sieci lokalnej."
+
+[tr-tr]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr, TerraMaster NAS'ınız için minimalist, açık kaynaklı bir web akış okuyucusudur. RSS ve Atom akışları ekleyin, bunları temiz üç bölmeli görünümde okuyun, favorilerinizi yıldızlayın ve aboneliklerinizi OPML biçiminde içe veya dışa aktarın. Resmî yarr Docker görüntüsünden (MIT Lisansı) paketlenmiştir. Varsayılan olarak hesap veya parola gerekmez: uygulamaya ulaşabilen herkes akışlarınızı okuyup yönetebilir, bu nedenle onu yalnızca yerel ağınızda tutun. Akışlar ve okuma durumu TOS veri klasöründe yaşar ve yeniden başlatmalardan sağ çıkar. Web arayüzü yalnızca yerel ağınız için düz HTTP'dir."
+
+[ru-ru]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr — минималистичный RSS-ридер с открытым исходным кодом для вашего NAS TerraMaster. Добавляйте RSS- и Atom-ленты, читайте их в удобном трёхпанельном виде, отмечайте избранное звёздочкой, импортируйте и экспортируйте подписки в формате OPML. Собрано из официального Docker-образа yarr (лицензия MIT). По умолчанию не нужны ни учётная запись, ни пароль: любой, кто может достучаться до приложения, может читать ваши ленты и управлять ими — поэтому держите приложение только в локальной сети. Ленты и состояние прочтения живут в папке данных TOS и переживают перезапуски. Веб-интерфейс — обычный HTTP только для локальной сети."
+
+[pt-pt]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "O Yarr é um leitor de feeds web minimalista e de código aberto para o seu NAS TerraMaster. Adicione feeds RSS e Atom, leia-os numa vista clara de três painéis, marque os favoritos com uma estrela e importe ou exporte as suas subscrições em formato OPML. Empacotado a partir da imagem Docker oficial do yarr (Licença MIT). Por predefinição, não é preciso conta nem palavra-passe: quem conseguir alcançar a aplicação pode ler e gerir os seus feeds — por isso, mantenha-a apenas na sua rede local. Os feeds e o estado de leitura ficam na pasta de dados do TOS e sobrevivem a reinícios. A interface web é HTTP simples, apenas para a sua rede local."
+
+[cs-cz]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr je minimalistická open-source čtečka webových kanálů pro váš NAS TerraMaster. Přidávejte RSS a Atom kanály, čtěte je v přehledném třípanelovém zobrazení, označujte oblíbené hvězdičkou a importujte či exportujte svá předplatná ve formátu OPML. Zabaleno z oficiálního Docker obrazu yarr (licence MIT). Ve výchozím nastavení není potřeba žádný účet ani heslo: kdokoli, kdo se k aplikaci dostane, může číst a spravovat vaše kanály — používejte ji proto pouze ve své místní síti. Kanály a stav přečtení žijí ve složce dat TOS a přežijí restarty. Webové rozhraní je prosté HTTP pouze pro vaši místní síť."
+
+[da-dk]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr er en minimalistisk open source-webfeedlæser til dit TerraMaster NAS. Tilføj RSS- og Atom-feeds, læs dem i en overskuelig visning med tre paneler, stjernemarker dine favoritter og importer eller eksporter dine abonnementer som OPML. Pakket fra det officielle yarr-Docker-image (MIT-licens). Som standard kræves ingen konto eller adgangskode: Alle, der kan nå appen, kan læse og administrere dine feeds — så brug den kun på dit lokale netværk. Feeds og læsestatus ligger i TOS-datamappen og overlever genstarter. Webgrænsefladen er almindelig HTTP kun til dit lokale netværk."
+
+[nl-nl]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr is een minimalistische opensource-webfeedlezer voor je TerraMaster NAS. Voeg RSS- en Atom-feeds toe, lees ze in een overzichtelijke weergave met drie panelen, markeer favorieten met een ster en importeer of exporteer je abonnementen als OPML. Verpakt vanuit de officiële yarr-Docker-image (MIT-licentie). Standaard zijn geen account of wachtwoord nodig: iedereen die de app kan bereiken, kan je feeds lezen en beheren — gebruik de app dus alleen op je lokale netwerk. Feeds en leesstatus staan in de TOS-gegevensmap en overleven herstarts. De webinterface is gewone HTTP, alleen voor je lokale netwerk."
+
+[nb-no]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr er en minimalistisk feedleser med åpen kildekode for ditt TerraMaster NAS. Legg til RSS- og Atom-feeder, les dem i en oversiktlig trepanelsvisning, stjernemerk favoritter og importer eller eksporter abonnementene dine som OPML. Pakket fra det offisielle yarr-Docker-bildet (MIT-lisens). Som standard trengs ingen konto eller passord: Alle som kan nå appen, kan lese og administrere feedene dine — så bruk den bare på ditt lokale nettverk. Feeder og lesestatus ligger i TOS-datamappen og overlever omstarter. Nettgrensesnittet er ren HTTP kun for ditt lokale nettverk."
+
+[sv-se]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr är en minimalistisk feedläsare med öppen källkod för din TerraMaster NAS. Lägg till RSS- och Atom-flöden, läs dem i en tydlig trepanelsvy, stjärnmarkera favoriter och importera eller exportera dina prenumerationer som OPML. Paketerad från den officiella yarr-Docker-avbilden (MIT-licens). Som standard behövs inget konto eller lösenord: Alla som kan nå appen kan läsa och hantera dina flöden — så använd den bara i ditt lokala nätverk. Flöden och lässtatus ligger i TOS-datamappen och överlever omstarter. Webbgränssnittet är vanlig HTTP endast för ditt lokala nätverk."
+
+[el-gr]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Το Yarr είναι ένας μινιμαλιστικός αναγνώστης ροών ιστού ανοιχτού κώδικα για το TerraMaster NAS σας. Προσθέστε ροές RSS και Atom, διαβάστε τες σε μια καθαρή προβολή τριών πλαισίων, σημειώστε τα αγαπημένα με αστέρι και εισαγάγετε ή εξαγάγετε τις συνδρομές σας ως OPML. Συσκευασμένο από την επίσημη εικόνα Docker του yarr (Άδεια MIT). Από προεπιλογή δεν χρειάζεται λογαριασμός ή κωδικός πρόσβασης: όποιος μπορεί να φτάσει στην εφαρμογή μπορεί να διαβάσει και να διαχειριστεί τις ροές σας — γι' αυτό κρατήστε την μόνο στο τοπικό σας δίκτυο. Οι ροές και η κατάσταση ανάγνωσης βρίσκονται στον φάκελο δεδομένων TOS και επιβιώνουν από επανεκκινήσεις. Η διεπαφή ιστού είναι απλό HTTP μόνο για το τοπικό σας δίκτυο."
+
+[ro-ro]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr este un cititor web de fluxuri minimalist și open source pentru NAS-ul tău TerraMaster. Adaugă fluxuri RSS și Atom, citește-le într-o vizualizare clară cu trei panouri, marchează favoritele cu o stea și importă sau exportă abonamentele ca OPML. Împachetat din imaginea Docker oficială yarr (Licența MIT). În mod implicit nu sunt necesare cont sau parolă: oricine poate ajunge la aplicație poate citi și gestiona fluxurile tale — deci ține-o doar în rețeaua ta locală. Fluxurile și starea de citire se află în dosarul de date TOS și supraviețuiesc repornirilor. Interfața web este HTTP simplu, numai pentru rețeaua ta locală."
+
+[th-th]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr คือโปรแกรมอ่านฟีดบนเว็บแบบเรียบง่ายและโอเพนซอร์สสำหรับ TerraMaster NAS ของคุณ เพิ่มฟีด RSS และ Atom อ่านได้ในมุมมองสามบานหน้าต่างที่ชัดเจน ติดดาวรายการโปรด และนำเข้าหรือส่งออกการสมัครรับข้อมูลของคุณเป็น OPML บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ yarr (MIT License) โดยค่าเริ่มต้นไม่ต้องใช้บัญชีหรือรหัสผ่าน ใครก็ตามที่เข้าถึงแอปได้สามารถอ่านและจัดการฟีดของคุณได้ ดังนั้นโปรดใช้เฉพาะในเครือข่ายท้องถิ่นของคุณ ฟีดและสถานะการอ่านอยู่ในโฟลเดอร์ข้อมูล TOS และยังคงอยู่หลังการรีสตาร์ต ส่วนติดต่อเว็บเป็น HTTP ธรรมดาสำหรับเครือข่ายท้องถิ่นของคุณเท่านั้น"
+
+[vi-vn]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr là trình đọc feed web tối giản, mã nguồn mở cho NAS TerraMaster của bạn. Thêm các feed RSS và Atom, đọc chúng trong giao diện ba khung rõ ràng, đánh dấu sao các mục yêu thích, đồng thời nhập hoặc xuất các đăng ký của bạn dưới dạng OPML. Được đóng gói từ image Docker chính thức của yarr (Giấy phép MIT). Theo mặc định không cần tài khoản hay mật khẩu: bất kỳ ai có thể truy cập ứng dụng đều có thể đọc và quản lý các feed của bạn, vì vậy hãy chỉ dùng trong mạng nội bộ của bạn. Các feed và trạng thái đã đọc nằm trong thư mục dữ liệu TOS và tồn tại sau khi khởi động lại. Giao diện web là HTTP thuần túy, chỉ dành cho mạng nội bộ của bạn."
+
+[id-id]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr adalah pembaca feed web minimalis dan sumber terbuka untuk NAS TerraMaster Anda. Tambahkan feed RSS dan Atom, bacalah dalam tampilan tiga panel yang rapi, bintangi favorit Anda, serta impor atau ekspor langganan Anda sebagai OPML. Dikemas dari image Docker resmi yarr (Lisensi MIT). Secara default tidak diperlukan akun atau kata sandi: siapa pun yang dapat menjangkau aplikasi dapat membaca dan mengelola feed Anda, jadi gunakan hanya di jaringan lokal Anda. Feed dan status baca berada di folder data TOS dan bertahan setelah restart. Antarmuka web adalah HTTP biasa, hanya untuk jaringan lokal Anda."
+
+[ar-sa]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr هو قارئ خلاصات ويب بسيط ومفتوح المصدر لجهاز TerraMaster NAS الخاص بك. أضف خلاصات RSS وAtom، واقرأها في عرض نظيف من ثلاثة أجزاء، ونجّم مفضلاتك، واستورد اشتراكاتك أو صدّرها بصيغة OPML. تم تجميعه من صورة Docker الرسمية لـ yarr (رخصة MIT). لا حاجة إلى حساب أو كلمة مرور افتراضيًا: أي شخص يمكنه الوصول إلى التطبيق يمكنه قراءة خلاصاتك وإدارتها، لذا احتفظ به على شبكتك المحلية فقط. تعيش الخلاصات وحالة القراءة في مجلد بيانات TOS وتبقى بعد إعادة التشغيل. واجهة الويب هي HTTP عادي لشبكتك المحلية فقط."
+
+[he-il]
+name = "Yarr"
+auth = "__PUBLISHER__"
+descript = "Yarr הוא קורא הזנות אינטרנט מינימליסטי בקוד פתוח עבור ה-NAS של TerraMaster. הוסיפו הזנות RSS ו-Atom, קראו אותן בתצוגה נקייה של שלושה חלוניות, סמנו מועדפים בכוכב, וייבאו או ייצאו את המנויים שלכם כ-OPML. נארז מתמונת ה-Docker הרשמית של yarr (רישיון MIT). כברירת מחדל אין צורך בחשבון או בסיסמה: כל מי שיכול להגיע לאפליקציה יכול לקרוא ולנהל את ההזנות שלכם, לכן השתמשו בה רק ברשת המקומית שלכם. ההזנות ומצב הקריאה נמצאים בתיקיית הנתונים של TOS ושורדים הפעלות מחדש. ממשק האינטרנט הוא HTTP רגיל, לרשת המקומית שלכם בלבד."

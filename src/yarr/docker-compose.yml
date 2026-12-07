@@ -1,0 +1,61 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: nkanaev/yarr:v2.9
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The image's own Cmd stores the SQLite database at
+      # /data/yarr.db (see below), so the single TOS data folder
+      # is mounted at /data. It holds yarr.db (feeds, folders,
+      # items, read/star state, settings) plus its WAL files —
+      # the app's entire state. An empty data folder is safe:
+      # yarr creates the database and runs its migrations on
+      # first start (verified live: "db version is 0. migrating
+      # to 15").
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # Web UI only (yarr listens on 7070 inside the container).
+    # No other port is published (the single-port policy, same as
+    # the other apps).
+    ports:
+      - "18113:7070"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image runs as root by design (no User
+    # in the image config) and the entrypoint is the yarr binary
+    # itself (no privilege drop or chown step). There is no
+    # upstream -u guidance to follow (unlike Copyparty #29), so
+    # the package leaves the image's own user alone (same
+    # reasoning as Kopia #32).
+    # No command: override — the image's own Cmd is exactly what
+    # the package wants: yarr -addr 0.0.0.0:7070 -db /data/yarr.db
+    # (the binary defaults to loopback 127.0.0.1:7070 and to
+    # ~/.config/yarr/storage.db, so the image's Cmd is load-bearing
+    # and must not be dropped).
+    # No YARR_AUTH is set: by default yarr ships with no login at
+    # all (see the .lang, disclosed in all 26 languages). Setting
+    # YARR_AUTH would add a single username:password login, but
+    # the login cookie is set with the Secure flag, which browsers
+    # drop over the plain-HTTP LAN connection TOS uses — so a
+    # packaged default credential would not even log in. Leaving
+    # auth unset is therefore both the upstream default and the
+    # only configuration that works over plain HTTP; the .lang
+    # tells the user to keep the app on the local network.
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config. The image is
+      # Alpine-based and ships busybox wget (verified live in
+      # /usr/bin/wget; no curl, python3 or bash), so the probe is
+      # a wget GET of the app index (GET / answers 200 with the
+      # yarr reader, no login required). start_period is 60s;
+      # yarr starts in under a second, so first response is fast.
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:7070/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18113
+    protocol: http

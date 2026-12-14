@@ -4,16 +4,18 @@ services:
   __APP_ID__:
     image: nkanaev/yarr:v2.9
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # The image's own Cmd stores the SQLite database at
+    # /data/yarr.db (see below), so the single TOS data folder
+    # is mounted at /data. It holds yarr.db (feeds, folders,
+    # items, read/star state, settings) plus its WAL files —
+    # the app's entire state. An empty data folder is safe:
+    # yarr creates the database and runs its migrations on
+    # first start (verified live: "db version is 0. migrating
+    # to 15").
     volumes:
-      # The image's own Cmd stores the SQLite database at
-      # /data/yarr.db (see below), so the single TOS data folder
-      # is mounted at /data. It holds yarr.db (feeds, folders,
-      # items, read/star state, settings) plus its WAL files —
-      # the app's entire state. An empty data folder is safe:
-      # yarr creates the database and runs its migrations on
-      # first start (verified live: "db version is 0. migrating
-      # to 15").
       - /Volume1/DockerAppData/__APP_ID__/data:/data
     # Web UI only (yarr listens on 7070 inside the container).
     # No other port is published (the single-port policy, same as
@@ -22,7 +24,7 @@ services:
       - "18113:7070"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image runs as root by design (no User
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image runs as root by design (no User
     # in the image config) and the entrypoint is the yarr binary
     # itself (no privilege drop or chown step). There is no
     # upstream -u guidance to follow (unlike Copyparty #29), so
